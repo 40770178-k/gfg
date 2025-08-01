@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Authentication</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="">
+    </head>
+    <body>
+        <h3>signin</h3>
+
+        <form action="/signin" method="post">
+        {% csrf_token %}
+            <label for="">username</label>
+            <input type="text" name="username" id="username" placeholder="Enter your username" Required>
+            <br>
+
+            <label for="">password</label>
+            <input type="password" name="pass1" id="pass1" placeholder="Enter Your password" Required>
+            <br>
+
+            
+            
+            <button type="submit">sign in</button>
+        </form>
+
+        
+        <script src="" async defer></script>
+
+    </body>    
+</html>
